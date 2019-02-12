@@ -1,0 +1,6 @@
+* [Concept of the PyRAT framework](prog_concept)
+* [General programming hints](Programming guidelines)
+* [Programming a new module / FilterWorker](Programmig-a-FilterWorker)
+* [Programming a full Worker](prog_worker)
+* [Using annotations / meta data](prog_meta)
+* [Reporting bugs](Reporting bugs)
