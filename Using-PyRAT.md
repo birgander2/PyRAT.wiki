@@ -1,4 +1,4 @@
-* [Starting PyRAT](Starting PyRAT)
+* [Starting PyRAT](Starting-PyRAT)
 * [PyRAT data layers](Data layers)
 * [Help system](Help System)
 * [CLI / batch interface](Batch mode commands)
