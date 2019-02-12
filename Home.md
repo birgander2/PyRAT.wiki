@@ -2,4 +2,4 @@
 
 * About PyRat
 * [User Guide](Using-PyRAT)
-* Programmer's Guide
+* [Programmer's Guide](Programming-PyRAT)
