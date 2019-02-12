@@ -12,12 +12,9 @@ Currently, the follwing modules are existing in PyRAT:
 * **save:**	Exporting / writing data to disc
 * **filter:**	Various image manipulations. 
 * **transform:** Geometrical transforms
-* **tomo:**	Tomographic processing routines
 * **insar:**	Interferometric processing routines
 * **polsar:**	Polarimetric routines
-* **circular:**	Circular SAR
 * **plugins:**	The plugin interface routines
-* **dlrload:**  DLR specific data import
 
 ---
 To list all existing data layers, use `listlayer()` or `info()`:
