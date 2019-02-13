@@ -3,4 +3,4 @@
 * [Programming a new module / FilterWorker](Programming-a-FilterWorker)
 * [Programming a full Worker](Programming-a-full-Worker-class)
 * [Using annotations / meta data](Using-annotations---meta-data)
-* [Reporting bugs](Help-system)
+* [Reporting bugs](Reporting-bugs)
