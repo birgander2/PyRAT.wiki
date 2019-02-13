@@ -18,7 +18,7 @@ pyrat.run --debug
 ```
 Alternatively, at the beginning of your own PyRAT scripts, use `pyrat_init(debug=True)` instead of `pyrat_init()`
 
-1.  Switch on *debug mode* during script exection
+2.  Switch on *debug mode* during script exection
 
     To move from normal mode to debug mode, use
 ```    
@@ -26,7 +26,7 @@ pyrat._debug = True
 ```
 the following code will run in debug mode. Switch it off in the same way.
 
-1.  Tell your class not to use multiprocessing
+3.  Tell your class not to use multiprocessing
 
     In the constructor of your class, you have two possibilies to change multiprocessing behaviour:
 ```   
@@ -49,7 +49,7 @@ self.blockprocess = False
 ```
 in the constructor not to use blockprocessing. 
 
-1.  Change blocksize:
+2.  Change blocksize:
 ```
 self.blocksize = 512
 ```
@@ -58,14 +58,14 @@ will change the blocksize to another value. If you want instead to change the de
 pyrat.Worker.blocksize = 512
 ```
 
-1.  Use vertical blocks
+3.  Use vertical blocks
 ```
 self.vblocks = True
 ```
 in the constructor. Set it back to false to return to horizontal blocks.
 
 
-1.  Set block overlap
+4.  Set block overlap
 ```
 self.blockoverlap = N
 ```
